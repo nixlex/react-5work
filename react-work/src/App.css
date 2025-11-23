@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+  color: #333;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.header p {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 300;
+}
+
+.controls {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #999;
+  background: white;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 30px;
+}
+
+.loading p {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 300;
+}
+
+.error p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.retry-button {
+  padding: 10px 24px;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: 300;
+}
+
+.retry-button:hover {
+  background: #333;
+}
+
+.results-info {
+  background: white;
+  padding: 12px 20px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 20px;
+}
+
+.results-info p {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 300;
+}
+
+.facts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fact-card {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e0e0e0;
+  transition: border-color 0.2s;
+}
+
+.fact-card:hover {
+  border-color: #ccc;
+}
+
+.fact-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+  font-weight: 300;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border: 1px solid #e0e0e0;
+}
+
+.no-results p {
+  font-size: 1rem;
+  color: #999;
+  font-weight: 300;
+}
+
+.load-more {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.load-more-button {
+  padding: 12px 32px;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: 300;
+}
+
+.load-more-button:hover:not(:disabled) {
+  background: #333;
+}
+
+.load-more-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 20px 15px;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+  }
+
+  .fact-card {
+    padding: 20px;
+  }
+}
